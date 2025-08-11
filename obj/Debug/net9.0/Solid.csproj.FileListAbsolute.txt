@@ -1,0 +1,15 @@
+D:\solid\obj\Debug\net9.0\Solid.GeneratedMSBuildEditorConfig.editorconfig
+D:\solid\obj\Debug\net9.0\Solid.AssemblyInfoInputs.cache
+D:\solid\obj\Debug\net9.0\Solid.AssemblyInfo.cs
+D:\solid\obj\Debug\net9.0\Solid.csproj.CoreCompileInputs.cache
+D:\solid\obj\Debug\net9.0\Solid.sourcelink.json
+D:\solid\bin\Debug\net9.0\Solid.exe
+D:\solid\bin\Debug\net9.0\Solid.deps.json
+D:\solid\bin\Debug\net9.0\Solid.runtimeconfig.json
+D:\solid\bin\Debug\net9.0\Solid.dll
+D:\solid\bin\Debug\net9.0\Solid.pdb
+D:\solid\obj\Debug\net9.0\Solid.dll
+D:\solid\obj\Debug\net9.0\refint\Solid.dll
+D:\solid\obj\Debug\net9.0\Solid.pdb
+D:\solid\obj\Debug\net9.0\Solid.genruntimeconfig.cache
+D:\solid\obj\Debug\net9.0\ref\Solid.dll
